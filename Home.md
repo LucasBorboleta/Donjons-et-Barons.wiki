@@ -6,6 +6,7 @@ Le jeu « Donjons et Barons » est un jeu de plateau d’atmosphère féodale po
 
 Voir les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)" pour les **règles détaillées**.
 
+![LucasBorboletaAtYouTube](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Lucas-Borboleta-filigrane.png)
 Voir la playlist **YouTube** [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) pour des **vidéos** sur les règles et des parties filmées
 
 Ce projet est en phase de test et de paramétrage, tout en restant ouvert à l'exploration d'extension des règles.
