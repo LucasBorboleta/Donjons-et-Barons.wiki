@@ -27,4 +27,4 @@ Le concept du choix d'un ordre de dispersion/concentration/recrutement depuis un
 
 ![situation](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-2024-0519-1712.jpg)
 
-![https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-zoom-2024-0519-1712.jpg](zoom)
+![zoom](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-zoom-2024-0519-1712.jpg)
