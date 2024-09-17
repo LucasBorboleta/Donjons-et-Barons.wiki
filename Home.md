@@ -3,7 +3,7 @@ Le jeu « Donjons et Barons » est un jeu de plateau d’atmosphère féodale po
 
 ![](https://github.com/LucasBorboleta/Donjons-et-Barons/tree/main/pictures/la-boite-donjons-et-barons-202-40611-1930.jpg)
 
-Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir les fichiers "[Word](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.docx)" ou "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)" pour les **règles détaillées**.
+Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)" pour les **règles détaillées**.
 
 Voir la playlist **YouTube** [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) pour des **vidéos** sur les règles et des parties filmées
 
