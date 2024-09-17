@@ -14,7 +14,7 @@ Plus de [photos](#Photos) ci-dessous.
 
 Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)".
 
-Ce projet est en phase très avancée de test et de paramétrage, mais reste ouvert à l'exploration d'extension des règles.
+Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
 ## Informations générales
 
