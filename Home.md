@@ -12,7 +12,7 @@ Plus de [photos](#Photos) ci-dessous.
 
 [![LucasBorboletaAtYouTube](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Lucas-Borboleta-filigrane.png)](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) Voir la playlist YouTube [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) pour des vidéos sur les **règles** et des **parties** filmées
 
-Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)".
+Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)". Also available in "[English](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-and-Barons-the-rules.pdf)"
 
 Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
