@@ -16,7 +16,7 @@ Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorb
 
 Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
-[Play test on Tabletopia](https://tabletopia.com/games/donjons-et-barons-qtzv6q/680x340)
+[Playtest the game on Tabletopia](https://tabletopia.com/games/donjons-et-barons-qtzv6q/680x340)
 
 ## Informations générales
 
