@@ -16,6 +16,8 @@ Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorb
 
 Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
+<iframe width="680" height="340" frameborder="0" allowtransparency="true" scrolling="no" src="https://tabletopia.com/games/donjons-et-barons/680x340"></iframe>
+
 ## Informations générales
 
 Nombre de joueurs : 2 à 4 / Age minimum : 10 ans / Durée de partie : 45 à 90 minutes / Jeu expert
