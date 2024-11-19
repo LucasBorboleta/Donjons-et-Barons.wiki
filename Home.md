@@ -12,6 +12,8 @@ Donjons & Barons est un wargame abstrait et léger dans lequel le hasard s'appli
 
 Plus de [photos](#Photos) ci-dessous. 
 
+La ["sell sheet" de "Donjons et Barons"]([photos](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/docs/Sell-sheet--Donjons-et-Barons--Lucas-Borboleta.pdf) en PDF.
+
 [![LucasBorboletaAtYouTube](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Lucas-Borboleta-filigrane.png)](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) Voir la playlist YouTube [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) pour des vidéos sur les **règles** et des **parties** filmées.
 
 Les **règles détaillées** à lire dans le "[PDF](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)". The **rulebook** is also available in "[English](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-and-Barons-the-rules.pdf)".
