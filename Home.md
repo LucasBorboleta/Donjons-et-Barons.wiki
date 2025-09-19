@@ -1,8 +1,7 @@
 # Donjons et Barons : les règles du jeu
 
-<img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-2024-0519-1712.jpg" width="350">
-
 [Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
+<img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-2024-0519-1712.jpg" width="350">
 
 Le jeu « Donjons et Barons » est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs incarnant des barons qui s’opposent dans la construction de donjons sur des territoires aux richesses variées. 
 
