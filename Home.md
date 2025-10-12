@@ -2,7 +2,7 @@
 
 [Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
 
-<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-2024-0519-1712.jpg" width="350"></a>
+<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-b" width="350"></a>
 
 Le jeu « Donjons et Barons » est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs incarnant des barons qui s’opposent dans la construction de donjons sur des territoires aux richesses variées. 
 
@@ -42,8 +42,8 @@ Le concept de blocage des communications avec le commandement est inspiré du «
 
 ## Photos
 
-![situation](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-2024-0519-1712.jpg)
+![situation](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-a.jpg)
 
-![zoom](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Donjons-et-Barons-zoom-2024-0519-1712.jpg)
+![zoom](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-b.jpg)
 
-![boite](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/la-boite-donjons-et-barons-202-40611-1930.jpg)
+![boite](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/la-boite-donjons-et-barons-2025-1004-1906.jpg)
