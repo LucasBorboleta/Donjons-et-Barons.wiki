@@ -1,4 +1,5 @@
-# Terre de Barons (anciennement Donjons et Barons) : les règles du jeu
+# Terre de Barons : les règles du jeu
+(anciennement Donjons et Barons)
 
 [Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
 
