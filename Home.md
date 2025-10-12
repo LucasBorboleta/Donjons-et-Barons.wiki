@@ -1,16 +1,16 @@
-# Donjons et Barons : les règles du jeu
+# Terre de Barons (anciennement Donjons et Barons) : les règles du jeu
 
 [Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
 
 <a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-b.jpg" width="350"></a>
 
-Le jeu « Donjons et Barons » est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs incarnant des barons qui s’opposent dans la construction de donjons sur des territoires aux richesses variées. 
+Le jeu « Terre de Barons » est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs, incarnant des barons, qui s’opposent dans la construction de donjons sur des terres aux richesses renouvelées à chaque partie. 
 
-A chaque tour de jeu, un baron se déplace et ordonne des mouvements à ses troupes ou des opérations sur ses donjons, ou encore déplace ses chevaliers pour bloquer les ordres des barons adverses. 
+A votre tour de jeu, vous déplacez vos officiers, un baron et deux chevaliers, qui recrutent vos troupes, puis leur commandent des déplacements et des constructions de donjons. 
 
-Quel baron sera le plus riche avant tous les autres ?
+La course à la terre sera rude, car vos adversaires pourront bloquer vos ordres ou attaquer vos troupes et vos donjons. Quel baron sera le plus riche en terre avant tous les autres ?
 
-Donjons & Barons est un wargame abstrait et léger dans lequel le hasard s'applique aux ressources, mais pas aux batailles.
+« Terre de Barons » est un wargame abstrait et léger dans lequel le hasard s'applique aux ressources, mais pas aux batailles.
 
 Plus de [photos](#Photos) ci-dessous ; la ["sell sheet"](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/docs/Sell-sheet--Donjons-et-Barons--Lucas-Borboleta.pdf).
 
