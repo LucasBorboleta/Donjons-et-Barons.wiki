@@ -1,5 +1,5 @@
 # Terre de Barons : les règles du jeu
-(anciennement Donjons et Barons)
+(Anciennement Donjons et Barons)
 
 [Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
 
