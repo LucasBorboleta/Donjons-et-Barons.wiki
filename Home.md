@@ -1,17 +1,17 @@
 # Terre de Barons : les règles du jeu
 (Anciennement Donjons et Barons)
 
-[Vidéo d'aperçu en 3 minutes](https://youtu.be/yue0-xfUyKo)
+[Vidéo d'aperçu en 5 minutes](https://youtu.be/nkRVwUYoVZw)
 
-<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-b.jpg" width="350"></a>
+<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1105.jpg" width="350"></a>
 
-Le jeu « Terre de Barons » est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs, incarnant des barons, qui s’opposent dans la construction de donjons sur des terres aux richesses renouvelées à chaque partie. 
+Le jeu « Terre de Barons » (anciennement « Donjons et Barons ») est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs, incarnant des barons, qui s’opposent dans la construction de donjons sur des terres aux richesses renouvelées à chaque partie.
 
-A votre tour de jeu, vous déplacez vos officiers, un baron et deux chevaliers, qui recrutent vos troupes, puis leur commandent des déplacements et des constructions de donjons. 
+A votre tour de jeu, vous déplacez vos officiers, un baron et deux chevaliers, qui recrutent vos troupes, puis leur commandent des déplacements et des constructions de donjons.
 
 La course à la terre sera rude, car vos adversaires pourront bloquer vos ordres ou attaquer vos troupes et vos donjons. Quel baron sera le plus riche en terre avant tous les autres ?
 
-« Terre de Barons » est un wargame abstrait et léger dans lequel le hasard s'applique aux ressources, mais pas aux batailles.
+Terre de Barons est un wargame léger dans lequel le hasard s'applique aux ressources du tour de jeu, mais pas aux batailles.
 
 Plus de [photos](#Photos) ci-dessous ; la ["sell sheet"](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/docs/Sell-sheet--Donjons-et-Barons--Lucas-Borboleta.pdf).
 
