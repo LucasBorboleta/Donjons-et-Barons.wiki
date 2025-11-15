@@ -42,8 +42,15 @@ Le concept de blocage des communications avec le commandement est inspiré du «
 
 ## Photos
 
-![situation](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-a.jpg)
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1105.jpg)
 
-![zoom](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1012-b.jpg)
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1105-14061.jpg)
 
-![boite](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/la-boite-donjons-et-barons-2025-1004-1906.jpg)
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1109-0952-42.jpg)
+
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1109-1014-16.jpg)
+
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/la-boite-donjons-et-barons-2025-1004-1906.jpg)
+
+
+
