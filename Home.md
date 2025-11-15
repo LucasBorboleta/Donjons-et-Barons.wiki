@@ -13,7 +13,7 @@ La course à la terre sera rude, car vos adversaires pourront bloquer vos ordres
 
 Terre de Barons est un wargame léger dans lequel le hasard s'applique aux ressources du tour de jeu, mais pas aux batailles.
 
-Plus de [photos](#Photos) ci-dessous ; la ["sell sheet"](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/docs/Sell-sheet--Donjons-et-Barons--Lucas-Borboleta.pdf).
+Plus de [photos](#Photos) ci-dessous.
 
 Les [règles détaillées](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)" à lire en français. The [rulebook](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-and-Barons-the-rules.pdf) is also available in English.
 
