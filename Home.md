@@ -17,7 +17,7 @@ Plus de [photos](#Photos) ci-dessous.
 
 Les [règles détaillées](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-et-Barons-les-regles.pdf)" à lire en français. The [rulebook](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/Donjons-and-Barons-the-rules.pdf) is also available in English.
 
-[![LucasBorboletaAtYouTube](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Lucas-Borboleta-filigrane.png)](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) Voir la playlist YouTube [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) pour des vidéos sur les **règles** et des **parties** filmées.
+[![LucasBorboletaAtYouTube](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Lucas-Borboleta-filigrane.png)](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8) Voir la playlist YouTube Terre-de-Barons (et aussi [Donjons-et-Barons](https://www.youtube.com/playlist?list=PLui_B_YF7szNSGDArisupSQ0EuoTJJkg8)) pour des vidéos sur les **règles** et des **parties** filmées.
 
 Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
