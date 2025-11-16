@@ -21,7 +21,7 @@ Les [règles détaillées](https://github.com/LucasBorboleta/Donjons-et-Barons/b
 
 Ce projet est en phase très avancée de test, mais reste ouvert à l'exploration d'extension des règles.
 
-<img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100">[Playtest "Donjons & Barons" on Tabletopia](https://tabletopia.com/games/donjons-et-barons-qtzv6q/680x340)
+<img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100">[Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-4zur8p/680x340)
 
 ## Informations générales
 
